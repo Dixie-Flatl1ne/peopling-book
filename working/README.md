@@ -40,3 +40,9 @@ Kept out of this public repo by `.gitignore`, and absent from the working tree:
   drafts rather than archived because neither is explicitly superseded by name.
 - `archive/superseded-chapters/99-coda-the-universe-trying-to-wake-up.md` is the first cut
   of the epilogue. The manuscript carries a later rewrite of it.
+- The five `drafts/chapter-*-listening-draft.md` files (chapters 1, 2, 5, 6 and 7) are the
+  editorial record of the September 2026 listening edit. Their text was applied to the
+  manuscript on 14 September 2026, so they are **not live**.
+- `ch7-evidence/september-2026-update-notes.md` and `ch7-evidence/snapshot-2026-09-14.json`
+  are the working notes and aggregate counts behind the chapter 7 listening draft. The
+  published form is `ch7-evidence/september-2026-published-snapshot.md`.

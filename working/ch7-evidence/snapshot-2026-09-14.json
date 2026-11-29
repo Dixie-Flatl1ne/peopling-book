@@ -1,0 +1,189 @@
+{
+  "date_local": "2026-09-14",
+  "timezone": "Australia/Sydney",
+  "status": "Draft evidence only; no publication or deployment.",
+  "scope": "Read-only aggregate queries and selected non-secret configuration fields. No message content, names, IDs, credentials or private transcripts included.",
+  "correspondence": {
+    "observed_at_utc": "2026-09-13T14:19:37.180558+00:00",
+    "source": "curated.v_messages using the existing agent_reader role, read-only repeatable-read transaction",
+    "count_unit": "distinct source-message id, grouped by channel",
+    "total_visible_source_messages": 234793,
+    "channels": [
+      {
+        "channel": "discord",
+        "view_rows": 56671,
+        "source_messages": 56671,
+        "chats_or_threads": 398,
+        "earliest": "2025-04-13 14:17:48.529000+00:00",
+        "latest": "2026-07-14 16:31:50.443000+00:00",
+        "september_messages": 0
+      },
+      {
+        "channel": "gmail",
+        "view_rows": 53357,
+        "source_messages": 53357,
+        "chats_or_threads": 37401,
+        "earliest": "2004-09-12 13:00:13+00:00",
+        "latest": "2026-09-11 12:04:37+00:00",
+        "september_messages": 573
+      },
+      {
+        "channel": "sms",
+        "view_rows": 30874,
+        "source_messages": 30874,
+        "chats_or_threads": 1522,
+        "earliest": "2017-12-22 17:02:46+00:00",
+        "latest": "2026-07-04 01:00:56.470015+00:00",
+        "september_messages": 0
+      },
+      {
+        "channel": "whatsapp",
+        "view_rows": 93891,
+        "source_messages": 93891,
+        "chats_or_threads": 158,
+        "earliest": "2024-06-07 09:38:07+00:00",
+        "latest": "2026-09-13 14:19:32+00:00",
+        "september_messages": 1285
+      }
+    ],
+    "limitation": "This is the filtered reader view, not the complete raw archive. June counted a different channel mix and raw-row scope. Chat/thread totals are channel-specific, not people counts. September interval starts 2026-09-01T00:00:00Z."
+  },
+  "hindsight": {
+    "facts": {
+      "bank": "whatsapp-history",
+      "kind": "memories",
+      "total": 154435,
+      "state": "valid",
+      "retrieved_at": "2026-09-13T14:17:26.371313+00:00",
+      "snapshot": false
+    },
+    "documents": {
+      "bank": "whatsapp-history",
+      "kind": "documents",
+      "total": 7798,
+      "state": null,
+      "retrieved_at": "2026-09-13T14:19:43.022858+00:00",
+      "snapshot": false
+    },
+    "limitation": "Inventory endpoint totals, not a full enumeration or a transactionally consistent cross-bank snapshot. Valid derived memory records are not independently verified facts or source-message counts; source documents include historical records."
+  },
+  "hermes": {
+    "live_default_model": "gpt-5.6-sol",
+    "provider": "openai-codex",
+    "memory_provider": "hindsight",
+    "bank_id": "whatsapp-history",
+    "recall_types": "observation",
+    "services_active": [
+      "hermes-gateway.service",
+      "correspondence-hindsight-sync.timer",
+      "engineering-memory-sync.timer"
+    ],
+    "source_repository_head": "84d2942690a9307716b72465f3eb254db92ff619",
+    "sessions_since_september_1": [
+      {
+        "source": "cli",
+        "model": "gpt-5.6-sol",
+        "sessions": 75,
+        "earliest_start": "2026-09-04 13:14:31",
+        "latest_start": "2026-09-13 03:41:43"
+      },
+      {
+        "source": "cron",
+        "model": "gpt-5.6-sol",
+        "sessions": 538,
+        "earliest_start": "2026-09-01 05:23:23",
+        "latest_start": "2026-09-12 23:00:15"
+      },
+      {
+        "source": "cron",
+        "model": "minimax-m3",
+        "sessions": 3,
+        "earliest_start": "2026-09-01 08:00:07",
+        "latest_start": "2026-09-05 05:02:58"
+      },
+      {
+        "source": "desktop",
+        "model": "gpt-5.6-sol",
+        "sessions": 277,
+        "earliest_start": "2026-09-01 05:10:21",
+        "latest_start": "2026-09-13 12:37:48"
+      },
+      {
+        "source": "desktop",
+        "model": "minimax-m3",
+        "sessions": 2,
+        "earliest_start": "2026-09-05 04:50:59",
+        "latest_start": "2026-09-05 04:51:19"
+      },
+      {
+        "source": "subagent",
+        "model": "gpt-5.6-sol",
+        "sessions": 113,
+        "earliest_start": "2026-09-03 18:43:03",
+        "latest_start": "2026-09-13 01:36:43"
+      },
+      {
+        "source": "tool",
+        "model": "gpt-5.6-sol",
+        "sessions": 104,
+        "earliest_start": "2026-09-05 03:47:32",
+        "latest_start": "2026-09-12 17:00:11"
+      },
+      {
+        "source": "tool",
+        "model": "gpt-6-astra",
+        "sessions": 2,
+        "earliest_start": "2026-09-06 00:32:19",
+        "latest_start": "2026-09-06 00:34:07"
+      },
+      {
+        "source": "whatsapp",
+        "model": null,
+        "sessions": 2,
+        "earliest_start": "2026-09-06 07:57:57",
+        "latest_start": "2026-09-09 05:39:04"
+      },
+      {
+        "source": "whatsapp",
+        "model": "gpt-5.6-sol",
+        "sessions": 17,
+        "earliest_start": "2026-09-03 18:28:06",
+        "latest_start": "2026-09-13 12:04:40"
+      }
+    ],
+    "session_limitations": "Counts are session rows started since 2026-09-01 UTC on this Hermes host. They include automated jobs and tool/subagent sessions; model is session metadata, not an audit of every API call. Not total Codex/Claude usage."
+  },
+  "engineering_distribution": {
+    "observed_date_local": "2026-09-14",
+    "source": "Live engineering-memory service status (read-only)",
+    "records": 49,
+    "unique_record_ids_with_completed_delivery": 22,
+    "completed_delivery_rows": 49,
+    "completed_deliveries_by_bank": {
+      "claude": 22,
+      "codex": 21,
+      "whatsapp-history": 6
+    },
+    "held_revisions": 27,
+    "limitation": "Delivery completion means extracted copies confirmed by the service. It does not prove later recall, independent verification by each recipient, understanding or improved behaviour."
+  },
+  "user_confirmed_usage": {
+    "date_local": "2026-09-14",
+    "source": "Stefan's current message in this editing task",
+    "channels_agents_models": [
+      "WhatsApp",
+      "Hermes",
+      "Codex / Astra",
+      "Opus"
+    ],
+    "limitation": "No cross-application totals or model-level quality comparison inferred."
+  },
+  "runtime_sha256": {
+    "correspondence/store.py": "5cdf9507e92faf1aeccfc2c308123d08813392e9dc9b05f6e7e33a724c3e6067",
+    "correspondence/privacy.py": "eed5931251ed6923dba08d81ee826175661cca49e5f3d71edf42f5f770491dc1",
+    "correspondence_hindsight_sync.py": "c78c67f565bfac983f895abd0fcad27abb0be05e99572e3afa548386fd188286",
+    "context-memory/correspondence_reader.py": "5e6e125a2969c398b8492767918af2499ed8dfeee01d094d7b351c76ee097250",
+    "engineering-memory/service.py": "c37a4141f103eacee79d173d17bea026f040807f04cddea59764b601a3ed0385",
+    "runtime-patches/sitecustomize.py": "7a8bddad53519be8f500dbdc1267e217ae9670e5bbd102e1ac715c81dcbebba0"
+  }
+}
