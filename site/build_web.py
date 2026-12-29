@@ -94,6 +94,7 @@ def build(book, output):
 <meta property="og:description" content="How Minds Stay in Sync, and Why Everything Depends on It. Read the complete book.">
 <meta property="og:type" content="book">
 <meta property="og:url" content="{CANONICAL}">
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Book","name":"Peopling","alternateName":"Peopling: How Minds Stay in Sync, and Why Everything Depends on It","url":"{CANONICAL}","author":{{"@type":"Person","name":"Stefan van der Wel","url":"https://stefanvanderwel.com/"}}}}</script>
 </head>''')
     if '@@FIGURE' in text:
         raise ValueError('Unrendered figure token in book')

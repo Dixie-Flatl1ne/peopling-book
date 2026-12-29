@@ -404,7 +404,7 @@ page = f'''<title>Peopling</title>
     <div class="tp-eyebrow">Self &middot; Other &middot; Organisation &middot; Machine</div>
     <h1>Peopling</h1>
     <p class="tp-sub">{html.escape(subtitle)}</p>
-    <p class="tp-author">Stefan van der Wel</p>
+    <p class="tp-author"><a href="https://stefanvanderwel.com/" rel="me">Stefan van der Wel</a></p>
     {audio_player}
     <p class="tp-thesis">You carry a model of the people you work with, and they carry a model of you.
       Working together depends on how well those pictures hold up, what you value
@@ -427,7 +427,7 @@ page = f'''<title>Peopling</title>
   <footer class="colophon">
     <div class="tp-rule" aria-hidden="true"></div>
     <p><b>Peopling</b> &middot; {html.escape(subtitle)}</p>
-    <p>Stefan van der Wel</p>
+    <p><a href="https://stefanvanderwel.com/" rel="me">Stefan van der Wel</a></p>
     <p class="back"><a href="#top">Back to the top</a></p>
   </footer>
 </main>
